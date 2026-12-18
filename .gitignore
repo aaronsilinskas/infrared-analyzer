@@ -209,3 +209,6 @@ __marimo__/
 # CircuitPythonSync
 /libArchive
 /stubArchive
+
+# Agent worktrees
+.claude/worktrees/
