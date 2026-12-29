@@ -13,3 +13,7 @@ Default names for the triage, `idea` and `wayfinder:*` labels. See `docs/agents/
 ### Domain docs
 
 Single-context: one `GLOSSARY.md` + `docs/adr/` at the repo root, each created when first needed. See `docs/agents/domain.md`.
+
+### Coding standards
+
+This code runs on a CircuitPython board. Apply the `embedded-python` skill when you write or review it.
